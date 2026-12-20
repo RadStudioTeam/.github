@@ -8,7 +8,7 @@
 
   把环境、配置与流程的复杂交给工具，把时间与专注还给研究者。
 
-  科研工具研发团队 · DeepWrite × RadStudio
+  科研工具研发团队 · DeepWrite × RadStudio × Rad3D
 
   <p>
     <a href="https://radstudioi.com"><img src="https://img.shields.io/badge/Website-radstudioi.com-234DE4?style=for-the-badge&labelColor=0C2043" alt="Website"></a>
@@ -20,7 +20,7 @@
 
 ## 关于我们
 
-**RadStudioTeam** 是 DeepWrite 与 RadStudio 的研发团队。我们相信，研究者的时间应该花在提出问题、验证想法和写下发现上，而不是消耗在环境安装、依赖冲突、配置调试这些与科研本身无关的事情上。
+**RadStudioTeam** 是 DeepWrite 与 RadStudio 的研发团队，也在探索面向平板的开源 CAD 项目 Rad3D。我们相信，研究者的时间应该花在提出问题、验证想法和写下发现上，而不是消耗在环境安装、依赖冲突、配置调试这些与科研本身无关的事情上。
 
 我们把这些复杂留给自己：RadStudio 把数据质控、特征提取、建模与评估搭成可视化、可复用的工作流；DeepWrite 把研究笔记、文献知识与论文写作收进同一个工作台。工具负责处理繁琐，让研究者把专注留给研究本身。
 
@@ -41,6 +41,14 @@ DeepWrite 把研究笔记、文献知识与论文写作收进同一个工作台�
 RadStudio 让研究者在画布上组织数据质控、特征提取、建模与评估，不必把精力耗在环境与配置上。实验方法可以保存为再次运行的流程；遇到团队自己的算法，可以在网页工作台编写、调试，检查通过后发布为组内可复用的算子。平台以医学影像组学为起点，面向医学影像与多组学研究。
 
 [访问官网](https://radstudioi.com) · [帮助文档](https://docs.radstudioi.com) · 商业平台
+
+## 开源 CAD：Rad3D
+
+**Rad3D** 是一个面向平板的开源 CAD 项目。当前开发与验证集中在 Windows x64：既提供带 OpenGL 三维视口的工作窗口，也提供无界面几何验证程序。
+
+Windows 0.0.3 开发版本已覆盖从草图到实体的基础建模链路：绘制并编辑草图，通过拉伸、旋转成型，使用布尔运算、移动、旋转、镜像、阵列、圆角、倒角与抽壳处理实体。工程可保存为 `.rad3d`，支持 STEP / STL 导入与导出，以及最近 50 步撤销、重做。
+
+> 项目仍处于早期开发阶段，平板端与更多能力仍在推进中。具体功能、限制与验证方式以 [Rad3D 仓库](https://github.com/RadStudioTeam/Rad3D) 的 README 为准。
 
 ## 更多公开项目
 
