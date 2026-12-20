@@ -10,7 +10,6 @@
   <p>
     <a href="https://radstudioi.com"><img src="https://img.shields.io/badge/Website-radstudioi.com-0B7A75?style=flat-square" alt="Website"></a>
     <a href="https://docs.radstudioi.com"><img src="https://img.shields.io/badge/Docs-docs.radstudioi.com-1E6FBA?style=flat-square" alt="Documentation"></a>
-    <a href="https://status.radstudioi.com/status"><img src="https://img.shields.io/badge/Status-Service%20status-2EA043?style=flat-square" alt="Service status"></a>
   </p>
 </div>
 
