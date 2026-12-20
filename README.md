@@ -6,4 +6,6 @@
 - [小鹭形象图](profile/assets/XiaoLu.png)
 - [标志素材](profile/assets/logos/)
 
-RadStudioTeam 是 DeepWrite 与 RadStudio 的研发团队。**让研究的每一步，都讲得清楚。**
+RadStudioTeam 是 DeepWrite 与 RadStudio 的研发团队。**让科研回归纯粹与简单。**
+
+把环境、配置与流程的复杂交给工具，把时间与专注还给研究者。
